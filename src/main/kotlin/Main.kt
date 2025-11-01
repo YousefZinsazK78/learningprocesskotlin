@@ -1,29 +1,22 @@
 package org.example
 
 fun main() {
-    //collections
-    //lists , sets , maps
+    //control flow
+    //if else / else if
+    //when expression
 
-    //read only list
-    val readonlyList = listOf<String>("yousef","john","terry")
-    println(readonlyList)
+    val obj = "hello"
+    when (obj){
+        "1" -> println("one")
+        "hello" -> println("greeting")
+        else -> println("unknown")
+    }
 
-    //mutable list
-    val mutableList = mutableListOf("yousef","john","terry")
-    println(mutableList)
+    val trafficLight = "green"
+    when {
+        trafficLight.equals("green") -> println("trafficLight is green")
+        trafficLight.equals("light") -> println("trafficLight is light")
+        else -> println("unknown")
+    }
 
-    //read only sets
-    val readonlySets = setOf<String>("yousef","john","terry")
-    println(readonlySets)
-
-    //mutable set
-    val mutableSet = mutableSetOf("yousef","john","terry")
-    println(mutableSet)
-
-    //read only map
-    val readonlyMap = mapOf<String, String>("key1" to "value1","key2" to "value2")
-    println(readonlyMap)
-
-    val mutableMap = mutableMapOf<String, String>("key1" to "value1","key2" to "value2")
-    println(mutableMap)
 }
