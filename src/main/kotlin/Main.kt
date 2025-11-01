@@ -1,11 +1,29 @@
 package org.example
 
 fun main() {
-    //types
-    val x : Int = 0 // int, short , long , byte / uint , ushort, ulong,  ubyte
-    val y : String = "yousef" // string
-    val z : Char = 'C' // characters
-    val c : (price : Double) -> Double = { price -> price * 0.1 } // function type
-    val b : Boolean = true // Boolean
+    //collections
+    //lists , sets , maps
 
+    //read only list
+    val readonlyList = listOf<String>("yousef","john","terry")
+    println(readonlyList)
+
+    //mutable list
+    val mutableList = mutableListOf("yousef","john","terry")
+    println(mutableList)
+
+    //read only sets
+    val readonlySets = setOf<String>("yousef","john","terry")
+    println(readonlySets)
+
+    //mutable set
+    val mutableSet = mutableSetOf("yousef","john","terry")
+    println(mutableSet)
+
+    //read only map
+    val readonlyMap = mapOf<String, String>("key1" to "value1","key2" to "value2")
+    println(readonlyMap)
+
+    val mutableMap = mutableMapOf<String, String>("key1" to "value1","key2" to "value2")
+    println(mutableMap)
 }
