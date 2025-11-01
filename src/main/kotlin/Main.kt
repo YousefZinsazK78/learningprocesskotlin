@@ -1,22 +1,48 @@
 package org.example
 
 fun main() {
-    //control flow
-    //if else / else if
-    //when expression
+    //loops and ranges
 
-    val obj = "hello"
-    when (obj){
-        "1" -> println("one")
-        "hello" -> println("greeting")
-        else -> println("unknown")
+    //for loop
+    for (numbers in 1..15){
+        println(numbers)
     }
 
-    val trafficLight = "green"
-    when {
-        trafficLight.equals("green") -> println("trafficLight is green")
-        trafficLight.equals("light") -> println("trafficLight is light")
-        else -> println("unknown")
+    val cakes = listOf<String>("carrot", "cheese", "chocolate")
+
+    for (cake in cakes){
+        println(cake)
     }
 
+    for (numbers in 1..100){
+        if (numbers % 3 == 0){
+            println("fizz")
+        } else if (numbers % 5 == 0){
+            println("buzz")
+        } else if (numbers % 3 == 0 && numbers % 5 == 0){
+            println("fizzbuzz")
+        } else {
+            println(numbers)
+        }
+    }
+
+    val words = listOf("dinosaur", "limousine", "magazine", "language")
+
+    for (word in words){
+        if(word.startsWith("l")){
+            println(word)
+        }
+    }
+
+    var cakes_count = 0
+    while(cakes_count < 3){
+        println(cakes_count)
+        cakes_count++
+    }
+
+    var cakes_baked = 0
+    do{
+        println(cakes_baked)
+        cakes_baked++
+    } while (cakes_baked < 3)
 }
